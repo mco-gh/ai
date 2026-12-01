@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 1: Your First Website · Build an App with AI</title>
+  <meta name="description" content="Week 1: how the web works, installing Claude Code, and a first draft of your personal website.">
+  <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
+  <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ai/style.css">
+  <script type="module" src="/ai/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/ai/"><img class="brand-mark" src="/ai/icon.svg" alt="">Build an App with AI</a>
+  <nav class="nav" aria-label="Course">
+    <a href="/ai/">Home</a>
+    <a href="/ai/setup/">Setup</a>
+    <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
+    <a href="/ai/help/">Help</a>
+    <button class="theme-btn" type="button">☀️ Light</button>
+  </nav>
+</div></header>
+
+<main id="main" class="narrow" style="--c:var(--blue)">
+  <section class="hero wk-hero">
+    <div class="eyebrow">Week 1</div>
+    <h1>Your First Website</h1>
+    <p>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</p>
+  </section>
+
+  <div class="agenda">
+    <div><b>Talk</b>How the web works</div>
+    <div><b>Demo</b>A website from one prompt</div>
+    <div><b>Hands-on</b>Your personal website, first draft</div>
+    <div><b>Homework</b>Make it yours</div>
+  </div>
+
+  <h2>This week's ideas</h2>
+
+  <h3>Four kinds of app</h3>
+  <div class="grid">
+    <div class="card"><b>⌨️ Command line</b><p class="muted">Text in, text out, in a terminal window. Claude Code can run this way.</p></div>
+    <div class="card"><b>🖥️ Desktop</b><p class="muted">Installed on your computer: Word, Photoshop, the Claude app.</p></div>
+    <div class="card"><b>📱 Mobile</b><p class="muted">Installed from an app store on your phone.</p></div>
+    <div class="card" style="border-color:var(--blue)"><b>🌐 Web</b><p class="muted">Runs in a browser, so anyone with the link can use it on any device. <b>That's what we'll build.</b></p></div>
+  </div>
+
+  <h3>How the web works</h3>
+  <p>The web was invented by Tim Berners-Lee in 1989 so scientists could share documents. It still works the same basic way:</p>
+  <ol class="steps">
+    <li><b>You type an address</b> (a URL) like <code>https://mco.dev/apps/</code> into your browser.</li>
+    <li><b>Your browser asks a server</b>, a computer somewhere on the internet, for that page.</li>
+    <li><b>The server sends back files</b>: mostly HTML, CSS, and JavaScript.</li>
+    <li><b>Your browser turns those files</b> into the page you see.</li>
+  </ol>
+
+  <h3>The three languages of every web page</h3>
+  <div class="grid">
+    <div class="card tile" style="--c:var(--orange)"><div class="ico">🦴</div><h3>HTML</h3><p class="muted">The <b>structure</b>: headings, paragraphs, pictures, links, and buttons. Lives in files like <code>index.html</code>.</p></div>
+    <div class="card tile" style="--c:var(--pink)"><div class="ico">🎨</div><h3>CSS</h3><p class="muted">The <b>style</b>: colours, fonts, spacing, and layout. Lives in files like <code>style.css</code>.</p></div>
+    <div class="card tile" style="--c:var(--violet)"><div class="ico">⚡</div><h3>JavaScript</h3><p class="muted">The <b>behaviour</b>: what happens when you click, type, or scroll. Lives in files like <code>script.js</code>.</p></div>
+  </div>
+  <p>You won't need to write these yourself; Claude Code will. But knowing which is which helps you ask for the right thing and understand what it did.</p>
+
+  <h3>Meet Claude Code</h3>
+  <p>Claude Code is an <b>AI agent</b>: rather than just answering questions, it can plan a piece of work, create and edit files in your project folder, run commands, and check its own results. It asks your permission before it changes things, and it explains what it did. Your job is to be a good director: say clearly what you want, look at the result, and ask for changes.</p>
+
+  <h2>In class: your personal website</h2>
+  <ol class="steps">
+    <li><b>Make a project folder</b> called <code>my-website</code> inside your course folder.</li>
+    <li><b>Open it in Claude Code</b> (Claude app → Code tab → choose <code>my-website</code>).</li>
+    <li><b>Describe your site.</b> Start from this prompt and change the details in brackets:
+      <div class="prompt"><span class="label">Prompt</span><pre>Build me a simple personal website as plain HTML, CSS, and JavaScript files (no frameworks, no build step).
+About me: [your name, what you do, two or three things you enjoy].
+Pages: a home page with a short introduction, plus an "About" section and a "Projects" section I can add to later.
+Style: [bright and playful / calm and minimal / your favourite colours]. It must look good on phones too.
+When you're done, tell me which file to open in my browser and explain briefly what each file does.</pre></div>
+    </li>
+    <li><b>Open the result</b> in your browser (double-click <code>index.html</code>).</li>
+    <li><b>Ask for changes</b>, one or two at a time. For example:
+      <div class="prompt"><span class="label">Prompt</span><pre>Make the heading bigger, add a photo placeholder next to my introduction, and add a dark mode that follows my computer's setting.</pre></div>
+    </li>
+  </ol>
+
+  <div class="note"><span>💡</span><div><p><b>Your website is just files.</b> Look in the <code>my-website</code> folder: everything you see in the browser is in there. Next week we'll save those files to GitHub, and in week 3 we'll put them on the web.</p></div></div>
+
+  <h2>Homework</h2>
+  <p class="progress" data-for="w1"></p>
+  <ul class="check" data-id="w1">
+    <li><label><input type="checkbox" value="content"><span>Replace any placeholder text with real content about you.</span></label></li>
+    <li><label><input type="checkbox" value="change3"><span>Make at least three changes of your own with Claude Code, and look at what changed each time.</span></label></li>
+    <li><label><input type="checkbox" value="explain"><span>Ask Claude Code to explain one of your files to you line by line.</span></label></li>
+    <li><label><input type="checkbox" value="idea"><span>Start thinking about the app you'd like to build. Jot down a few ideas, big or small.</span></label></li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" target="_blank" rel="noopener">How the web works</a> (MDN)</li>
+    <li><a href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank" rel="noopener">Claude Code documentation</a></li>
+  </ul>
+
+  <div class="pager">
+    <a href="/ai/setup/"><small>Previous</small>← Setup</a>
+    <a class="next" href="/ai/week-2/"><small>Next</small>Week 2: Web Apps and GitHub →</a>
+  </div>
+</main>
+
+<footer class="foot">© 2026 <a href="https://mco.dev/">Marc Cohen</a></footer>
+</body>
+</html>

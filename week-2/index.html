@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 2: Web Apps and GitHub · Build an App with AI</title>
+  <meta name="description" content="Week 2: web pages vs. web apps vs. mobile apps, front ends, and back ends, and saving your website to GitHub.">
+  <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
+  <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ai/style.css">
+  <script type="module" src="/ai/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/ai/"><img class="brand-mark" src="/ai/icon.svg" alt="">Build an App with AI</a>
+  <nav class="nav" aria-label="Course">
+    <a href="/ai/">Home</a>
+    <a href="/ai/setup/">Setup</a>
+    <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
+    <a href="/ai/help/">Help</a>
+    <button class="theme-btn" type="button">☀️ Light</button>
+  </nav>
+</div></header>
+
+<main id="main" class="narrow" style="--c:var(--teal)">
+  <section class="hero wk-hero">
+    <div class="eyebrow">Week 2</div>
+    <h1>Web Apps and GitHub</h1>
+    <p>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</p>
+  </section>
+
+  <div class="agenda">
+    <div><b>Talk</b>Pages, apps, front ends, and back ends</div>
+    <div><b>Demo</b>Turning a page into an app</div>
+    <div><b>Hands-on</b>Your website, saved on GitHub</div>
+    <div><b>Homework</b>Pick your app idea</div>
+  </div>
+
+  <h2>This week's ideas</h2>
+
+  <h3>Web page, web app, or mobile app?</h3>
+  <div class="table-wrap"><table>
+    <tr><th></th><th>Web page</th><th>Web app</th><th>Mobile app</th></tr>
+    <tr><th>What it does</th><td>Shows information</td><td>Does something: responds, calculates, remembers</td><td>Does something, on a phone</td></tr>
+    <tr><th>How you get it</th><td>Open a link</td><td>Open a link</td><td>Install from an app store</td></tr>
+    <tr><th>Works on</th><td>Any device with a browser</td><td>Any device with a browser</td><td>iPhone or Android, built separately</td></tr>
+    <tr><th>Examples</th><td>Your personal website</td><td><a href="https://mco.dev/apps/" target="_blank" rel="noopener">mco.dev/apps</a>, Google Maps</td><td>WhatsApp, banking apps</td></tr>
+  </table></div>
+  <p>In this course we build <b>web apps</b>: they're the quickest way to get something real in front of people, and they work on phones too.</p>
+
+  <h3>Front end and back end</h3>
+  <div class="split">
+    <div class="card tile" style="--c:var(--blue)"><div class="ico">🖥️</div><h3>Front end (FE)</h3><p class="muted">Everything that runs <b>in the browser</b>: the HTML, CSS, and JavaScript your visitors download. Cheap or free to host.</p></div>
+    <div class="card tile" style="--c:var(--pink)"><div class="ico">🗄️</div><h3>Back end (BE)</h3><p class="muted">Code that runs <b>on a server</b> you control: it can store shared data, keep secrets like API keys, and do heavy work. Costs more, and needs more care.</p></div>
+  </div>
+
+  <h3>Do I need a back end?</h3>
+  <div class="split">
+    <div class="card"><b>Front end only is fine when…</b><ul class="muted" style="margin:.5rem 0 0">
+      <li>each visitor only sees their own data (saved in their browser)</li>
+      <li>there are no secrets to hide</li>
+      <li>it's a tool, game, calculator, quiz, or flashcards</li></ul></div>
+    <div class="card"><b>You'll want a back end when…</b><ul class="muted" style="margin:.5rem 0 0">
+      <li>people share data: comments, bookings, high scores</li>
+      <li>you call a paid service, like an AI model, with your own key</li>
+      <li>you need accounts, payments, or email</li></ul></div>
+  </div>
+  <div class="note"><span>🧭</span><div><p><b>Rule of thumb:</b> start front end only. Most first apps don't need a back end, and you can add one later when you hit something that truly needs it.</p></div></div>
+
+  <h3>What is GitHub?</h3>
+  <p>GitHub is a website that stores your project's files <b>with their full history</b>. Programmers use it for almost everything, and it's just as useful for a hobbyist:</p>
+  <div class="grid">
+    <div class="card"><b>🛟 Backup</b><p class="muted">Your work is safe even if your laptop isn't.</p></div>
+    <div class="card"><b>⏪ Undo</b><p class="muted">Every saved version is kept, so you can always go back to one that worked.</p></div>
+    <div class="card"><b>🚀 Deploy</b><p class="muted">Netlify will publish your site straight from GitHub (week 3).</p></div>
+    <div class="card"><b>🤝 Share</b><p class="muted">Show your code to others, or work on it together.</p></div>
+  </div>
+  <p>A few words you'll hear:</p>
+  <ul>
+    <li><b>Repository (repo):</b> one project's folder on GitHub, with its history.</li>
+    <li><b>Commit:</b> a saved snapshot of your files, with a short note saying what changed.</li>
+    <li><b>Push:</b> sending your new commits from your laptop up to GitHub.</li>
+    <li><b>Pull request (PR):</b> a proposed change that someone reviews before it's merged in. Handy later; not needed for this course.</li>
+  </ul>
+
+  <h2>In class: save your website to GitHub</h2>
+  <ol class="steps">
+    <li><b>Create a free GitHub account</b> at <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Pick a username you're happy to show people: it can appear in your project addresses.</li>
+    <li><b>Open your <code>my-website</code> folder in Claude Code</b> and ask it to set things up:
+      <div class="prompt"><span class="label">Prompt</span><pre>I want to save this website to GitHub. I'm a beginner. Please:
+1. check whether git and the GitHub CLI (gh) are installed, and help me install them if not,
+2. help me log in to GitHub with gh,
+3. turn this folder into a git repository and make a first commit,
+4. create a new public GitHub repository called my-website and push to it,
+5. give me the link to the repository.
+Explain each step briefly before you do it.</pre></div>
+    </li>
+    <li><b>Open the link</b> and find your files on GitHub. Click a file, then <b>History</b>, to see your commit.</li>
+    <li><b>Make a change and save it again:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Add a footer with the current year and my name. Then commit with a clear message and push it to GitHub.</pre></div>
+    </li>
+  </ol>
+  <div class="note"><span>🔁</span><div><p><b>Your new habit:</b> whenever something works, ask Claude Code to <i>commit and push</i>. It's your save button and your undo history.</p></div></div>
+
+  <h2>Homework</h2>
+  <p class="progress" data-for="w2"></p>
+  <ul class="check" data-id="w2">
+    <li><label><input type="checkbox" value="push"><span>Make a few more improvements to your website, committing and pushing after each one.</span></label></li>
+    <li><label><input type="checkbox" value="history"><span>Look at your repo's history on GitHub and find your earliest version.</span></label></li>
+    <li><label><input type="checkbox" value="idea"><span>Choose your app idea. Write one or two sentences: who it's for and what it does.</span></label></li>
+    <li><label><input type="checkbox" value="febe"><span>Decide (or ask Claude) whether your idea needs a back end. Front end only is a great start.</span></label></li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://docs.github.com/en/get-started/start-your-journey/about-github-and-git" target="_blank" rel="noopener">About GitHub and Git</a></li>
+    <li><a href="https://cli.github.com/" target="_blank" rel="noopener">GitHub CLI</a> and <a href="https://desktop.github.com/" target="_blank" rel="noopener">GitHub Desktop</a> (a point-and-click alternative)</li>
+  </ul>
+
+  <div class="pager">
+    <a href="/ai/week-1/"><small>Previous</small>← Week 1: Your First Website</a>
+    <a class="next" href="/ai/week-3/"><small>Next</small>Week 3: Deploy Your Website →</a>
+  </div>
+</main>
+
+<footer class="foot">© 2026 <a href="https://mco.dev/">Marc Cohen</a></footer>
+</body>
+</html>

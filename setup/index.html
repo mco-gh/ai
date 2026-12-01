@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup · Build an App with AI</title>
+  <meta name="description" content="Get ready for the first class: laptop, Claude Pro, and the Claude app with Claude Code.">
+  <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
+  <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ai/style.css">
+  <script type="module" src="/ai/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/ai/"><img class="brand-mark" src="/ai/icon.svg" alt="">Build an App with AI</a>
+  <nav class="nav" aria-label="Course">
+    <a href="/ai/">Home</a>
+    <a href="/ai/setup/">Setup</a>
+    <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
+    <a href="/ai/help/">Help</a>
+    <button class="theme-btn" type="button">☀️ Light</button>
+  </nav>
+</div></header>
+
+<main id="main" class="narrow" style="--c:var(--orange)">
+  <section class="hero wk-hero">
+    <div class="eyebrow">Before the first class</div>
+    <h1>Setup</h1>
+    <p>About 20 minutes of setup now means we can start building straight away in week 1. If anything here doesn't work, don't worry: email me, or come a few minutes early and we'll fix it together.</p>
+  </section>
+
+  <h2>Your checklist</h2>
+  <p class="progress" data-for="setup"></p>
+  <ul class="check" data-id="setup">
+    <li><label><input type="checkbox" value="laptop"><span><b>A laptop or desktop computer</b> running macOS or Windows (Linux works too). Tablets, phones, and Chromebooks can't run Claude Code.</span></label></li>
+    <li><label><input type="checkbox" value="browser"><span><b>An up-to-date web browser</b>: Chrome, Edge, Firefox, or Safari.</span></label></li>
+    <li><label><input type="checkbox" value="pro"><span><b>A Claude Pro subscription.</b> Sign up at <a href="https://claude.ai/upgrade" target="_blank" rel="noopener">claude.ai</a>. It's $20/month, or the equivalent in your currency, and you can cancel after the course.</span></label></li>
+    <li><label><input type="checkbox" value="app"><span><b>The Claude desktop app</b>, installed from <a href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a> and signed in with your Pro account.</span></label></li>
+    <li><label><input type="checkbox" value="code"><span><b>Claude Code works:</b> in the Claude app, open the <b>Code</b> tab and try the test below.</span></label></li>
+    <li><label><input type="checkbox" value="folder"><span><b>A folder for the course</b>, for example <code>Documents/ai-course</code>, where your projects will live.</span></label></li>
+    <li><label><input type="checkbox" value="email"><span><b>Your class link.</b> You'll get the link to join the live lessons by email before the first class.</span></label></li>
+  </ul>
+
+  <h2>Try Claude Code</h2>
+  <ol class="steps">
+    <li><b>Open the Claude app and choose the Code tab.</b> This is Claude Code: an AI agent that can create and edit files on your computer, with your permission.</li>
+    <li><b>Pick your course folder</b> when it asks which folder to work in.</li>
+    <li><b>Paste this and press Enter:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Create a file called hello.html with a big, colourful "Hello from Claude Code!" heading, then tell me how to open it in my browser.</pre></div>
+    </li>
+    <li><b>Say yes when it asks permission</b> to create the file, then open <code>hello.html</code> in your browser. If you see the heading, you're ready. 🎉</li>
+  </ol>
+
+  <div class="note"><span>💡</span><div>
+    <p><b>Prefer the terminal?</b> Claude Code also runs as a command-line tool. Install it from <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">claude.com/product/claude-code</a>, then type <code>claude</code> in your course folder. Everything in this course works either way; the class demos use the Claude app.</p>
+  </div></div>
+
+  <h2>Coming up later (no need to do these yet)</h2>
+  <div class="grid">
+    <div class="card tile" style="--c:var(--teal)"><div class="ico">🐙</div><h3>GitHub account</h3><p class="muted">Free. We'll create it together in <a href="/ai/week-2/">week 2</a>.</p></div>
+    <div class="card tile" style="--c:var(--violet)"><div class="ico">🌍</div><h3>Netlify account</h3><p class="muted">Free. We'll create it together in <a href="/ai/week-3/">week 3</a>.</p></div>
+  </div>
+
+  <div class="pager">
+    <a class="next" href="/ai/week-1/"><small>Next</small>Week 1: Your First Website →</a>
+  </div>
+</main>
+
+<footer class="foot">© 2026 <a href="https://mco.dev/">Marc Cohen</a></footer>
+</body>
+</html>

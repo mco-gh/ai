@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; glossary · Build an App with AI</title>
+  <meta name="description" content="Troubleshooting, a jargon-free glossary, prompt tips, and useful links for Build an App with AI.">
+  <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
+  <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ai/style.css">
+  <script type="module" src="/ai/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/ai/"><img class="brand-mark" src="/ai/icon.svg" alt="">Build an App with AI</a>
+  <nav class="nav" aria-label="Course">
+    <a href="/ai/">Home</a>
+    <a href="/ai/setup/">Setup</a>
+    <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
+    <a href="/ai/help/">Help</a>
+    <button class="theme-btn" type="button">☀️ Light</button>
+  </nav>
+</div></header>
+
+<main id="main" class="narrow" style="--c:var(--violet)">
+  <section class="hero wk-hero">
+    <div class="eyebrow">Help</div>
+    <h1>Help &amp; glossary</h1>
+    <p>Stuck, confused, or just curious? Start here. If you're still stuck, email <a href="mailto:marc@mco.dev" style="color:#fff">marc@mco.dev</a>.</p>
+  </section>
+
+  <h2>Troubleshooting</h2>
+  <details class="faq"><summary>Claude Code says I'm not signed in, or can't use it</summary>
+    <p>Claude Code needs a paid plan: check you're signed in to the Claude app with the account that has Claude Pro. Sign out and back in if you upgraded recently.</p></details>
+  <details class="faq"><summary>Claude Code changed something I didn't want</summary>
+    <p>Say so straight away: "Undo your last change." If you've already committed a good version, you can also ask: "Throw away my uncommitted changes and go back to the last commit."</p></details>
+  <details class="faq"><summary>My page looks blank or broken in the browser</summary>
+    <p>Open the developer console (<kbd>F12</kbd>, or <kbd>⌥</kbd><kbd>⌘</kbd><kbd>J</kbd> in Chrome on a Mac), copy any red error messages, and paste them to Claude Code with a description of what you expected.</p></details>
+  <details class="faq"><summary>I changed my site but the live version hasn't changed</summary>
+    <p>Did you commit <i>and push</i>? Check your repo on GitHub for the change. Then check the Deploys page in Netlify for a failed deploy. Finally, refresh with <kbd>Shift</kbd> held down, as your browser may be showing an old copy.</p></details>
+  <details class="faq"><summary>git or GitHub is asking for a password</summary>
+    <p>GitHub no longer accepts your account password there. Ask Claude Code: "Help me log in to GitHub with the gh command so git can push."</p></details>
+  <details class="faq"><summary>I've hit my Claude usage limit</summary>
+    <p>Claude Pro has usage limits that reset every few hours. Take a break, or work on your plan and testing in the meantime. Shorter, focused conversations use less.</p></details>
+
+  <h2>Prompt starters</h2>
+  <div class="prompt"><span class="label">When you're lost</span><pre>Explain what this project does and how its files fit together, as if I'm new to programming.</pre></div>
+  <div class="prompt"><span class="label">Before a big change</span><pre>I want to [describe the change]. What's the simplest way to do it? Give me a short plan and wait for my OK before changing anything.</pre></div>
+  <div class="prompt"><span class="label">When something's broken</span><pre>When I [steps], I expected [what you expected] but instead [what happened]. Here's the error from the console: [paste]. Please find the cause and fix it, and explain what was wrong.</pre></div>
+  <div class="prompt"><span class="label">Saving your work</span><pre>Everything works. Commit these changes with a clear message and push to GitHub.</pre></div>
+
+  <h2>Glossary</h2>
+  <dl class="gloss">
+    <dt>AI agent</dt><dd>An AI that can carry out tasks, not just chat: plan, edit files, run commands, and check its results. Claude Code is one.</dd>
+    <dt>API</dt><dd>A way for one program to use another's services, like your app asking an AI model a question.</dd>
+    <dt>API key</dt><dd>A secret password that lets your app use a paid API. Never share it or put it on GitHub.</dd>
+    <dt>Back end (BE)</dt><dd>Code that runs on a server: stores shared data, keeps secrets, and does heavy work.</dd>
+    <dt>Browser</dt><dd>The program you use to view the web: Chrome, Safari, Edge, or Firefox.</dd>
+    <dt>Commit</dt><dd>A saved snapshot of your project, with a note about what changed.</dd>
+    <dt>CSS</dt><dd>The language for how a page looks: colours, fonts, and layout.</dd>
+    <dt>Deploy</dt><dd>Put a new version of your site or app on the web.</dd>
+    <dt>Developer console</dt><dd>A hidden panel in your browser that shows errors and other messages from a page.</dd>
+    <dt>Domain</dt><dd>A web address like <code>mco.dev</code>. Netlify gives you a free one ending in <code>netlify.app</code>.</dd>
+    <dt>Environment variable</dt><dd>A setting stored on the server, not in your code: the safe place for API keys.</dd>
+    <dt>Front end (FE)</dt><dd>Everything that runs in the visitor's browser: HTML, CSS, and JavaScript.</dd>
+    <dt>Git</dt><dd>The tool that records your project's history. GitHub stores git projects online.</dd>
+    <dt>GitHub</dt><dd>A website that stores your code and its history, and that Netlify deploys from.</dd>
+    <dt>Hosting</dt><dd>Keeping your site on a server that's always on, so anyone can visit.</dd>
+    <dt>HTML</dt><dd>The language for a page's structure and content: headings, text, images, and links.</dd>
+    <dt>JavaScript</dt><dd>The language that makes a page interactive.</dd>
+    <dt>LLM</dt><dd>Large language model: the kind of AI behind Claude.</dd>
+    <dt>Netlify</dt><dd>A hosting service that publishes your site from GitHub every time you push.</dd>
+    <dt>Netlify Functions</dt><dd>Small pieces of back-end code that Netlify runs for you.</dd>
+    <dt>Prompt</dt><dd>What you ask or tell an AI. Clear, specific prompts get better results.</dd>
+    <dt>Push</dt><dd>Send your commits from your computer up to GitHub.</dd>
+    <dt>Repository (repo)</dt><dd>A project folder tracked by git, usually also stored on GitHub.</dd>
+    <dt>Server</dt><dd>A computer on the internet that sends out web pages or runs back-end code.</dd>
+    <dt>Terminal</dt><dd>A text window for typing commands to your computer. Optional in this course.</dd>
+    <dt>URL</dt><dd>The full address of a page, like <code>https://mco.dev/ai/</code>.</dd>
+    <dt>Web app</dt><dd>A website that does something: responds to you, calculates, remembers.</dd>
+  </dl>
+
+  <h2>Useful links</h2>
+  <div class="grid">
+    <a class="card tile" style="--c:var(--orange); text-decoration:none; color:inherit" href="https://claude.ai" target="_blank" rel="noopener"><div class="ico">✳️</div><h3>Claude</h3><p class="muted">Your account and subscription.</p></a>
+    <a class="card tile" style="--c:var(--teal); text-decoration:none; color:inherit" href="https://github.com" target="_blank" rel="noopener"><div class="ico">🐙</div><h3>GitHub</h3><p class="muted">Your repositories.</p></a>
+    <a class="card tile" style="--c:var(--violet); text-decoration:none; color:inherit" href="https://app.netlify.com" target="_blank" rel="noopener"><div class="ico">🌍</div><h3>Netlify</h3><p class="muted">Your sites and deploys.</p></a>
+    <a class="card tile" style="--c:var(--blue); text-decoration:none; color:inherit" href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener"><div class="ico">📚</div><h3>MDN</h3><p class="muted">The web's best free reference.</p></a>
+  </div>
+
+  <div class="pager">
+    <a href="/ai/week-5/"><small>Previous</small>← Week 5: Final Topics and Show &amp; Tell</a>
+    <a class="next" href="/ai/"><small>Back to</small>Course home →</a>
+  </div>
+</main>
+
+<footer class="foot">© 2026 <a href="https://mco.dev/">Marc Cohen</a></footer>
+</body>
+</html>

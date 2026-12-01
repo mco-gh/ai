@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 5: Final Topics and Show &amp; Tell · Build an App with AI</title>
+  <meta name="description" content="Week 5: testing, debugging, costs, and looking after your app, then student demos.">
+  <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
+  <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ai/style.css">
+  <script type="module" src="/ai/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/ai/"><img class="brand-mark" src="/ai/icon.svg" alt="">Build an App with AI</a>
+  <nav class="nav" aria-label="Course">
+    <a href="/ai/">Home</a>
+    <a href="/ai/setup/">Setup</a>
+    <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
+    <a href="/ai/help/">Help</a>
+    <button class="theme-btn" type="button">☀️ Light</button>
+  </nav>
+</div></header>
+
+<main id="main" class="narrow" style="--c:var(--green)">
+  <section class="hero wk-hero">
+    <div class="eyebrow">Week 5</div>
+    <h1>Final Topics and Show &amp; Tell</h1>
+    <p>Student project demos, and the things that keep an app healthy once it's live: testing, debugging, costs, and maintenance.</p>
+  </section>
+
+  <div class="agenda">
+    <div><b>Talk</b>Testing, debugging, and looking after your app</div>
+    <div><b>Show &amp; Tell</b>Everyone demos their app</div>
+    <div><b>Wrap-up</b>What next?</div>
+  </div>
+
+  <h2>Testing</h2>
+  <ul>
+    <li><b>Be your own awkward user.</b> Click things twice, leave fields empty, type very long text, rotate your phone.</li>
+    <li><b>Try different devices</b> and browsers: phone, laptop, Safari, and Chrome.</li>
+    <li><b>Let Claude test too:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Review my app for bugs and edge cases a real user might hit. List what you find, worst first, and don't change anything until I say which to fix.</pre></div>
+    </li>
+  </ul>
+
+  <h2>Debugging</h2>
+  <ol class="steps">
+    <li><b>Describe exactly what happens</b>: what you did, what you expected, what you saw instead.</li>
+    <li><b>Look for error messages.</b> In your browser, open the developer console (<kbd>F12</kbd>, or <kbd>⌥</kbd><kbd>⌘</kbd><kbd>J</kbd> on a Mac in Chrome) and copy any red text.</li>
+    <li><b>Give Claude the evidence</b>: the error, a screenshot, the steps to make it happen.</li>
+    <li><b>If it's going round in circles</b>, go back to your last working commit and try a smaller step.</li>
+  </ol>
+
+  <h2>Know your files</h2>
+  <div class="table-wrap"><table>
+    <tr><th>File</th><th>What it's for</th></tr>
+    <tr><td><code>index.html</code></td><td>The page your visitors see first</td></tr>
+    <tr><td><code>style.css</code></td><td>Colours, fonts, and layout</td></tr>
+    <tr><td><code>script.js</code> / <code>app.js</code></td><td>What happens when people click and type</td></tr>
+    <tr><td><code>PLAN.md</code></td><td>Your plan: what the app is and where it's going</td></tr>
+    <tr><td><code>README.md</code></td><td>How the app works, for future you</td></tr>
+    <tr><td><code>netlify.toml</code></td><td>Settings for Netlify, if you need any</td></tr>
+    <tr><td><code>.gitignore</code></td><td>Files git should never save, like secrets</td></tr>
+  </table></div>
+
+  <h2>Looking after your app</h2>
+  <div class="grid">
+    <div class="card tile" style="--c:var(--orange)"><div class="ico">💷</div><h3>Watch your costs</h3><p class="muted">Check the usage pages of any paid service, and set spending limits and alerts.</p></div>
+    <div class="card tile" style="--c:var(--pink)"><div class="ico">🔑</div><h3>Guard your keys</h3><p class="muted">Keep them out of GitHub. If one leaks, delete it and make a new one straight away.</p></div>
+    <div class="card tile" style="--c:var(--blue)"><div class="ico">📝</div><h3>Keep notes</h3><p class="muted">Update <code>PLAN.md</code> and <code>README.md</code> as the app changes.</p></div>
+    <div class="card tile" style="--c:var(--violet)"><div class="ico">🧹</div><h3>Small, regular changes</h3><p class="muted">Commit often, so there's always a working version to return to.</p></div>
+  </div>
+
+  <h2 id="show-and-tell">Show &amp; Tell</h2>
+  <p>Each person gets about <b>3 minutes</b>. It doesn't need to be finished or perfect: show us what you made and what you learned.</p>
+  <ol class="steps">
+    <li><b>What it is</b>: one sentence. Who is it for?</li>
+    <li><b>Live demo</b>: show the main thing it does, on your live site.</li>
+    <li><b>One surprise</b>: something that went better or worse than you expected.</li>
+    <li><b>What's next</b>: the feature you'd add with another week.</li>
+  </ol>
+  <p class="progress" data-for="demo"></p>
+  <ul class="check" data-id="demo">
+    <li><label><input type="checkbox" value="url"><span>Your app's live link is ready to paste in the chat.</span></label></li>
+    <li><label><input type="checkbox" value="tabs"><span>Close other tabs and notifications before you share your screen.</span></label></li>
+    <li><label><input type="checkbox" value="practice"><span>Do one practice run, timed.</span></label></li>
+  </ul>
+
+  <h2>Where next?</h2>
+  <ul>
+    <li><b>Keep building.</b> Your website is now a place to collect projects: add a second app.</li>
+    <li><b>Explore</b> what others have built at <a href="https://mco.dev/apps/" target="_blank" rel="noopener">mco.dev/apps</a>, all made the same way.</li>
+    <li><b>Go deeper</b> with the free <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">MDN web development course</a>, so you understand more of what Claude writes.</li>
+    <li><b>Stay in touch</b>: send me your app at <a href="mailto:marc@mco.dev">marc@mco.dev</a>. I'd love to see where it goes.</li>
+  </ul>
+
+  <div class="pager">
+    <a href="/ai/week-4/"><small>Previous</small>← Week 4: Build and Deploy Your App</a>
+    <a class="next" href="/ai/help/"><small>Next</small>Help &amp; glossary →</a>
+  </div>
+</main>
+
+<footer class="foot">© 2026 <a href="https://mco.dev/">Marc Cohen</a></footer>
+</body>
+</html>
