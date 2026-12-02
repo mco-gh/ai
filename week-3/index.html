@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Week 3: Deploy Your Website · Build an App with AI</title>
-  <meta name="description" content="Week 3: hosting, connecting Netlify to GitHub, deploying your website, and planning your app.">
+  <title>Week 3: Build Your App · Build an App with AI</title>
+  <meta name="description" content="Week 3: web pages vs. web apps vs. mobile apps, good prompts, and a first working version of your app, live on your website.">
   <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
   <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/ai/style.css">
@@ -18,9 +18,9 @@
     <a href="/ai/">Home</a>
     <a href="/ai/setup/">Setup</a>
     <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
-    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
-    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
-    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Save and Publish Your Website">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Build Your App">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Improve Your App">4</a>
     <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
     <a href="/ai/help/">Help</a>
     <button class="theme-btn" type="button">☀️ Light</button>
@@ -30,76 +30,97 @@
 <main id="main" class="narrow" style="--c:var(--violet)">
   <section class="hero wk-hero">
     <div class="eyebrow">Week 3</div>
-    <h1>Deploy Your Website</h1>
-    <p>Open a Netlify account, connect it to your GitHub repo, and deploy your website.</p>
+    <h1>Build Your App</h1>
+    <p>Understand web pages vs. web apps vs. mobile apps, then turn your plan into a first working version of your app, live on your website.</p>
   </section>
 
   <div class="agenda">
-    <div><b>Talk</b>Hosting, deploying, and what it costs</div>
-    <div><b>Demo</b>From GitHub to a live site</div>
-    <div><b>Hands-on</b>Your website, live on the web</div>
-    <div><b>Homework</b>Write your app plan</div>
+    <div><b>Talk</b>Pages, apps, and how to prompt well</div>
+    <div><b>Demo</b>From PLAN.md to a working app</div>
+    <div><b>Hands-on</b>Your app, first version, live</div>
+    <div><b>Homework</b>Use it, and get feedback</div>
   </div>
 
   <h2>This week's ideas</h2>
 
-  <h3>Hosting and deploying</h3>
-  <p><b>Hosting</b> means keeping your files on a server that's always on and connected, so anyone can visit. <b>Deploying</b> means putting a new version there. We'll use <b>Netlify</b>, which hosts front-end sites for free and deploys automatically:</p>
+  <h3>Web page, web app, or mobile app?</h3>
+  <div class="table-wrap"><table>
+    <tr><th></th><th>Web page</th><th>Web app</th><th>Mobile app</th></tr>
+    <tr><th>What it does</th><td>Shows information</td><td>Does something: responds, calculates, remembers</td><td>Does something, on a phone</td></tr>
+    <tr><th>How you get it</th><td>Open a link</td><td>Open a link</td><td>Install from an app store</td></tr>
+    <tr><th>Works on</th><td>Any device with a browser</td><td>Any device with a browser</td><td>iPhone or Android, built separately</td></tr>
+    <tr><th>Examples</th><td>Your personal website</td><td><a href="https://mco.dev/apps/" target="_blank" rel="noopener">mco.dev/apps</a>, Google Maps</td><td>WhatsApp, banking apps</td></tr>
+  </table></div>
+  <p>In this course we build <b>web apps</b>: they're the quickest way to get something real in front of people, and they work on phones too.</p>
+
+  <h3>Front end and back end</h3>
+  <div class="split">
+    <div class="card tile" style="--c:var(--blue)"><div class="ico">🖥️</div><h3>Front end (FE)</h3><p class="muted">Everything that runs <b>in the browser</b>: the HTML, CSS, and JavaScript your visitors download. Cheap or free to host.</p></div>
+    <div class="card tile" style="--c:var(--pink)"><div class="ico">🗄️</div><h3>Back end (BE)</h3><p class="muted">Code that runs <b>on a server</b> you control: it can store shared data, keep secrets like API keys, and do heavy work. Costs more, and needs more care.</p></div>
+  </div>
+  <div class="split">
+    <div class="card"><b>Front end only is fine when…</b><ul class="muted" style="margin:.5rem 0 0">
+      <li>each visitor only sees their own data (saved in their browser)</li>
+      <li>there are no secrets to hide</li>
+      <li>it's a tool, game, calculator, quiz, or flashcards</li></ul></div>
+    <div class="card"><b>You'll want a back end when…</b><ul class="muted" style="margin:.5rem 0 0">
+      <li>people share data: comments, bookings, high scores</li>
+      <li>you call a paid service, like an AI model, with your own key</li>
+      <li>you need accounts, payments, or email</li></ul></div>
+  </div>
+  <div class="note"><span>🧭</span><div><p><b>Rule of thumb:</b> start front end only. Most first apps don't need a back end, and everything we build in class works without one.</p></div></div>
+
+  <h3>Good prompts are…</h3>
   <div class="grid">
-    <div class="card tile" style="--c:var(--blue)"><div class="ico">💬</div><h3>You ask</h3><p class="muted">Claude Code changes your files.</p></div>
-    <div class="card tile" style="--c:var(--teal)"><div class="ico">⬆️</div><h3>You push</h3><p class="muted">The new version goes to GitHub.</p></div>
-    <div class="card tile" style="--c:var(--violet)"><div class="ico">🌍</div><h3>Netlify publishes</h3><p class="muted">Within a minute, it's live for everyone.</p></div>
+    <div class="card"><b>🎯 Clear and specific</b><p class="muted">"Make the Start button green and twice as big", not "make it nicer".</p></div>
+    <div class="card"><b>🧩 Full of context</b><p class="muted">Who it's for, what you've tried, what you see right now.</p></div>
+    <div class="card"><b>✂️ One thing at a time</b><p class="muted">Small steps are easier to check, and easier to undo.</p></div>
+    <div class="card"><b>🖼️ Show, don't just tell</b><p class="muted">Paste error messages, screenshots, and examples.</p></div>
   </div>
 
-  <h3>No free lunch: what costs money</h3>
-  <div class="table-wrap"><table>
-    <tr><th>What</th><th>When</th><th>Typical cost</th></tr>
-    <tr><td><b>Building</b>: AI writing your code</td><td>While you work on it</td><td>Your Claude Pro subscription</td></tr>
-    <tr><td><b>Front-end hosting</b>: serving your files</td><td>Every visit</td><td>Free for small sites</td></tr>
-    <tr><td><b>Back-end services</b>: servers, databases, AI calls</td><td>Every use</td><td>Free tiers, then pay as you go. Can add up!</td></tr>
-  </table></div>
-  <p class="muted">Two rules of thumb: building costs are one-off, serving costs keep going; and front ends are cheap, back ends can be expensive.</p>
-
-  <h2>In class: put your website online</h2>
+  <h3>The build loop</h3>
   <ol class="steps">
-    <li><b>Sign up at <a href="https://app.netlify.com/signup" target="_blank" rel="noopener">netlify.com</a></b> and choose <b>Sign up with GitHub</b>. That links the two accounts.</li>
-    <li><b>Add a new site</b> (Netlify may call it a project): choose <b>Import an existing project</b>, then <b>GitHub</b>.</li>
-    <li><b>Pick your <code>my-website</code> repo.</b> Leave the build settings empty: your site is plain files, so there's nothing to build.</li>
-    <li><b>Click Deploy.</b> After a few seconds you'll get an address like <code>random-name-123.netlify.app</code>. Open it: that's your site, live on the web. 🎉</li>
-    <li><b>Give it a better name</b> in Netlify's site settings, for example <code>yourname.netlify.app</code>.</li>
-    <li><b>Prove the loop works.</b> Back in Claude Code:
-      <div class="prompt"><span class="label">Prompt</span><pre>Add a short "What I'm learning" section to my home page about this course. Then commit and push.</pre></div>
-      Refresh your live site a minute later and watch the change appear.
-    </li>
+    <li><b>Plan</b>: keep <code>PLAN.md</code> up to date as your idea changes.</li>
+    <li><b>Ask</b>: one feature or fix at a time.</li>
+    <li><b>Check</b>: try it yourself in the browser, like a user would. Does it do what you meant?</li>
+    <li><b>Save</b>: when it works, commit and push.</li>
+    <li><b>Ship</b>: Netlify publishes it automatically. Try it on your phone.</li>
   </ol>
-  <div class="note"><span>📱</span><div><p><b>Try it on your phone</b>, and send the link to a friend. Anything look wrong on a small screen? Tell Claude Code exactly what you see.</p></div></div>
+  <div class="note"><span>🤖</span><div><p><b>AI is fast, but not always right.</b> It can misunderstand you, or confidently do the wrong thing. Checking its work is your job, and the most important skill in this course. If it goes off the rails, it's fine to say "undo that" or to go back to your last commit.</p></div></div>
 
-  <h2>Homework: plan your app</h2>
-  <p>A good plan is the best prompt you'll ever write. Ask Claude to help you turn your idea into one:</p>
-  <div class="prompt"><span class="label">Prompt</span><pre>I'm a beginner planning my first web app. Interview me with a few questions, one at a time, then write a short project plan in a file called PLAN.md with these sections:
-- Name and one-sentence description
-- Who it's for and what problem it solves
-- Main features for a first version (keep it small: 3–5 features)
-- Nice-to-have features for later
-- Front end only, or does it need a back end? Why?
-- What each screen looks like, in words
-- How I'll know it works (simple tests I can try)</pre></div>
+  <h2>In class: build your app</h2>
+  <p>Your app will live <b>inside your website</b>, in its own folder, so it gets its own address like <code>yourname.netlify.app/my-app/</code>, with no new accounts needed.</p>
+  <ol class="steps">
+    <li><b>Open <code>my-website</code> in Claude Code</b> and copy your <code>PLAN.md</code> into it if it's elsewhere.</li>
+    <li><b>Start with the plan:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Read PLAN.md. Build the first version of this app in a new folder called my-app (replace with a short name for your app), using plain HTML, CSS, and JavaScript, front end only. Keep it simple and make it work well on phones. Before writing code, tell me your plan in a few bullet points and wait for my OK.</pre></div>
+    </li>
+    <li><b>Try it</b> in your browser. Ask for one fix or feature at a time.</li>
+    <li><b>Link it from your website:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Add my new app to the Projects section of my home page, with a one-line description and a link to it. Then commit and push.</pre></div>
+    </li>
+    <li><b>Visit your live site</b> and open your app from it. You've deployed an app! 🚀</li>
+  </ol>
+
+  <h2>Homework</h2>
+  <p>Next week is all about making your app better, so come with real problems to solve.</p>
   <p class="progress" data-for="w3"></p>
   <ul class="check" data-id="w3">
-    <li><label><input type="checkbox" value="live"><span>Your website is live at a name you like.</span></label></li>
-    <li><label><input type="checkbox" value="plan"><span>You have a <code>PLAN.md</code> for your app, small enough to build in a week.</span></label></li>
-    <li><label><input type="checkbox" value="share"><span>Share your plan with me by email if you'd like feedback before week 4.</span></label></li>
+    <li><label><input type="checkbox" value="core"><span>Get your app's main features working, and push each step.</span></label></li>
+    <li><label><input type="checkbox" value="use"><span>Use your app for real for a few days. Note what's annoying, confusing, or missing.</span></label></li>
+    <li><label><input type="checkbox" value="friend"><span>Ask a friend to try it on their phone and tell you what confused them.</span></label></li>
+    <li><label><input type="checkbox" value="list"><span>Bring a short list of the bugs and improvements you'd most like to tackle.</span></label></li>
   </ul>
 
   <h2>Links</h2>
   <ul>
-    <li><a href="https://docs.netlify.com/welcome/add-new-site/" target="_blank" rel="noopener">Netlify: add a new site</a></li>
-    <li><a href="https://docs.netlify.com/domains-https/custom-domains/" target="_blank" rel="noopener">Using your own domain name</a> (optional, costs a few pounds a year)</li>
+    <li><a href="https://docs.claude.com/en/docs/claude-code/common-workflows" target="_blank" rel="noopener">Claude Code: common workflows</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">MDN: learn web development</a></li>
   </ul>
 
   <div class="pager">
-    <a href="/ai/week-2/"><small>Previous</small>← Week 2: Web Apps and GitHub</a>
-    <a class="next" href="/ai/week-4/"><small>Next</small>Week 4: Build and Deploy Your App →</a>
+    <a href="/ai/week-2/"><small>Previous</small>← Week 2: Save and Publish Your Website</a>
+    <a class="next" href="/ai/week-4/"><small>Next</small>Week 4: Improve Your App →</a>
   </div>
 </main>
 

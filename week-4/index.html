@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Week 4: Build and Deploy Your App · Build an App with AI</title>
-  <meta name="description" content="Week 4: good prompts, a practical AI workflow, building your app with Claude Code, and deploying it onto your website.">
+  <title>Week 4: Improve Your App · Build an App with AI</title>
+  <meta name="description" content="Week 4: testing, debugging, and acting on feedback, so your app works well for real users.">
   <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
   <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/ai/style.css">
@@ -18,9 +18,9 @@
     <a href="/ai/">Home</a>
     <a href="/ai/setup/">Setup</a>
     <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
-    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
-    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
-    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Save and Publish Your Website">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Build Your App">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Improve Your App">4</a>
     <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
     <a href="/ai/help/">Help</a>
     <button class="theme-btn" type="button">☀️ Light</button>
@@ -30,58 +30,51 @@
 <main id="main" class="narrow" style="--c:var(--pink)">
   <section class="hero wk-hero">
     <div class="eyebrow">Week 4</div>
-    <h1>Build and Deploy Your App</h1>
-    <p>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it onto your website served by Netlify.</p>
+    <h1>Improve Your App</h1>
+    <p>Testing, debugging, and acting on feedback, so your app works well for real users.</p>
   </section>
 
   <div class="agenda">
-    <div><b>Talk</b>Good prompts and a workflow that works</div>
-    <div><b>Demo</b>From PLAN.md to a working app</div>
-    <div><b>Hands-on</b>Build your app, live on your site</div>
-    <div><b>Homework</b>Polish it for show and tell</div>
+    <div><b>Talk</b>Testing, debugging, and feedback</div>
+    <div><b>Demo</b>Hunting down a real bug</div>
+    <div><b>Hands-on</b>Work through your list</div>
+    <div><b>Homework</b>Polish it for Show &amp; Tell</div>
   </div>
 
   <h2>This week's ideas</h2>
 
-  <h3>Good prompts are…</h3>
-  <div class="grid">
-    <div class="card"><b>🎯 Clear and specific</b><p class="muted">"Make the Start button green and twice as big", not "make it nicer".</p></div>
-    <div class="card"><b>🧩 Full of context</b><p class="muted">Who it's for, what you've tried, what you see right now.</p></div>
-    <div class="card"><b>✂️ One thing at a time</b><p class="muted">Small steps are easier to check, and easier to undo.</p></div>
-    <div class="card"><b>🖼️ Show, don't just tell</b><p class="muted">Paste error messages, screenshots, and examples.</p></div>
-  </div>
+  <h3>Testing</h3>
+  <ul>
+    <li><b>Be your own awkward user.</b> Click things twice, leave fields empty, type very long text, rotate your phone.</li>
+    <li><b>Try different devices</b> and browsers: phone, laptop, Safari, and Chrome.</li>
+    <li><b>Let Claude test too:</b>
+      <div class="prompt"><span class="label">Prompt</span><pre>Review my app for bugs and edge cases a real user might hit. List what you find, worst first, and don't change anything until I say which to fix.</pre></div>
+    </li>
+  </ul>
 
-  <h3>The build loop</h3>
+  <h3>Debugging</h3>
   <ol class="steps">
-    <li><b>Plan</b>: keep <code>PLAN.md</code> up to date as your idea changes.</li>
-    <li><b>Ask</b>: one feature or fix at a time.</li>
-    <li><b>Check</b>: try it yourself in the browser, like a user would. Does it do what you meant?</li>
-    <li><b>Save</b>: when it works, commit and push.</li>
-    <li><b>Ship</b>: Netlify publishes it automatically. Try it on your phone.</li>
+    <li><b>Describe exactly what happens</b>: what you did, what you expected, what you saw instead.</li>
+    <li><b>Look for error messages.</b> In your browser, open the developer console (<kbd>F12</kbd>, or <kbd>⌥</kbd><kbd>⌘</kbd><kbd>J</kbd> on a Mac in Chrome) and copy any red text.</li>
+    <li><b>Give Claude the evidence</b>: the error, a screenshot, the steps to make it happen.</li>
+    <li><b>If it's going round in circles</b>, go back to your last working commit and try a smaller step.</li>
   </ol>
-  <div class="note"><span>🤖</span><div><p><b>AI is fast, but not always right.</b> It can misunderstand you, or confidently do the wrong thing. Checking its work is your job, and the most important skill in this course. If it goes off the rails, it's fine to say "undo that" or to go back to your last commit.</p></div></div>
+  <div class="prompt"><span class="label">When something's broken</span><pre>When I [steps], I expected [what you expected] but instead [what happened]. Here's the error from the console: [paste]. Please find the cause and fix it, and explain what was wrong.</pre></div>
+
+  <h3>Acting on feedback</h3>
+  <p>Last week's homework gave you a list. Work through it like a pro:</p>
+  <ol class="steps">
+    <li><b>Sort it</b>: bugs first, then the things that confused people, then new features.</li>
+    <li><b>One item at a time</b>: ask, check, then commit and push.</li>
+    <li><b>Update <code>PLAN.md</code></b> when you change your mind about what the app should do.</li>
+  </ol>
 
   <h3>Practical tips</h3>
   <ul>
     <li>Ask Claude to <b>improve your prompt</b> before running it: "How would you phrase this request more clearly?"</li>
-    <li>Ask it to <b>write tests</b> for the tricky parts.</li>
     <li>Ask it to <b>explain the code</b> in a <code>README.md</code>, so future you (and future Claude) understands it.</li>
     <li>If a conversation gets long and muddled, <b>start a fresh one</b> and point it at <code>PLAN.md</code>.</li>
   </ul>
-
-  <h2>In class: build your app</h2>
-  <p>Your app will live <b>inside your website</b>, in its own folder, so it gets its own address like <code>yourname.netlify.app/my-app/</code>, with no new accounts needed.</p>
-  <ol class="steps">
-    <li><b>Open <code>my-website</code> in Claude Code</b> and copy your <code>PLAN.md</code> into it if it's elsewhere.</li>
-    <li><b>Start with the plan:</b>
-      <div class="prompt"><span class="label">Prompt</span><pre>Read PLAN.md. Build the first version of this app in a new folder called my-app (replace with a short name for your app), using plain HTML, CSS, and JavaScript, front end only. Keep it simple and make it work well on phones. Before writing code, tell me your plan in a few bullet points and wait for my OK.</pre></div>
-    </li>
-    <li><b>Try it</b> in your browser. Ask for one fix or feature at a time.</li>
-    <li><b>Link it from your website:</b>
-      <div class="prompt"><span class="label">Prompt</span><pre>Add my new app to the Projects section of my home page, with a one-line description and a link to it. Then commit and push.</pre></div>
-    </li>
-    <li><b>Visit your live site</b> and open your app from it. You've deployed an app! 🚀</li>
-  </ol>
 
   <h3>If your app needs a back end</h3>
   <p>Netlify can run small pieces of back-end code for you, called <b>Netlify Functions</b>, from the same repo. That's the simplest next step if you need to keep a key secret or call an AI model.</p>
@@ -89,23 +82,31 @@
     <p><b>Never put API keys or passwords in your code or on GitHub.</b> Anyone can read a public repo, and bots search them for keys within minutes. Keep secrets in Netlify's <b>environment variables</b> instead, and set a spending limit with any paid service. Ask Claude Code: <i>"How do I keep this key secret on Netlify?"</i></p>
   </div></div>
 
+  <h2>In class: make it better</h2>
+  <ol class="steps">
+    <li><b>Run the review prompt</b> above and compare Claude's list with yours.</li>
+    <li><b>Fix the worst bug first</b>, then the most confusing part, committing and pushing after each.</li>
+    <li><b>Check on your phone</b> after every push. Is it still working everywhere?</li>
+    <li><b>Ask for help</b> whenever you're stuck: that's what class time is for.</li>
+  </ol>
+
   <h2>Homework</h2>
   <p class="progress" data-for="w4"></p>
   <ul class="check" data-id="w4">
-    <li><label><input type="checkbox" value="core"><span>Get your app's main features working.</span></label></li>
-    <li><label><input type="checkbox" value="friend"><span>Ask a friend to try it on their phone and tell you what confused them.</span></label></li>
+    <li><label><input type="checkbox" value="list"><span>Keep working through your list until the main features work well.</span></label></li>
     <li><label><input type="checkbox" value="readme"><span>Ask Claude Code for a <code>README.md</code> explaining your app's files.</span></label></li>
+    <li><label><input type="checkbox" value="retest"><span>Ask the friend who tried it before to try it again.</span></label></li>
     <li><label><input type="checkbox" value="demo"><span>Prepare your 3-minute demo for next week (see <a href="/ai/week-5/#show-and-tell">Show &amp; Tell</a>).</span></label></li>
   </ul>
 
   <h2>Links</h2>
   <ul>
-    <li><a href="https://docs.claude.com/en/docs/claude-code/common-workflows" target="_blank" rel="noopener">Claude Code: common workflows</a></li>
+    <li><a href="https://developer.chrome.com/docs/devtools/console" target="_blank" rel="noopener">Chrome DevTools: the console</a></li>
     <li><a href="https://docs.netlify.com/functions/overview/" target="_blank" rel="noopener">Netlify Functions</a> and <a href="https://docs.netlify.com/environment-variables/overview/" target="_blank" rel="noopener">environment variables</a></li>
   </ul>
 
   <div class="pager">
-    <a href="/ai/week-3/"><small>Previous</small>← Week 3: Deploy Your Website</a>
+    <a href="/ai/week-3/"><small>Previous</small>← Week 3: Build Your App</a>
     <a class="next" href="/ai/week-5/"><small>Next</small>Week 5: Final Topics and Show &amp; Tell →</a>
   </div>
 </main>

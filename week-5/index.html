@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Week 5: Final Topics and Show &amp; Tell · Build an App with AI</title>
-  <meta name="description" content="Week 5: testing, debugging, costs, and looking after your app, then student demos.">
+  <meta name="description" content="Week 5: costs, keeping your app running, and what's next, then everyone demos what they built.">
   <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
   <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/ai/style.css">
@@ -18,9 +18,9 @@
     <a href="/ai/">Home</a>
     <a href="/ai/setup/">Setup</a>
     <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
-    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
-    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
-    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Save and Publish Your Website">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Build Your App">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Improve Your App">4</a>
     <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
     <a href="/ai/help/">Help</a>
     <button class="theme-btn" type="button">☀️ Light</button>
@@ -31,31 +31,23 @@
   <section class="hero wk-hero">
     <div class="eyebrow">Week 5</div>
     <h1>Final Topics and Show &amp; Tell</h1>
-    <p>Student project demos, and the things that keep an app healthy once it's live: testing, debugging, costs, and maintenance.</p>
+    <p>Costs, keeping your app running, and what's next. Then everyone demos what they built.</p>
   </section>
 
   <div class="agenda">
-    <div><b>Talk</b>Testing, debugging, and looking after your app</div>
+    <div><b>Talk</b>Costs and looking after your app</div>
     <div><b>Show &amp; Tell</b>Everyone demos their app</div>
     <div><b>Wrap-up</b>What next?</div>
   </div>
 
-  <h2>Testing</h2>
-  <ul>
-    <li><b>Be your own awkward user.</b> Click things twice, leave fields empty, type very long text, rotate your phone.</li>
-    <li><b>Try different devices</b> and browsers: phone, laptop, Safari, and Chrome.</li>
-    <li><b>Let Claude test too:</b>
-      <div class="prompt"><span class="label">Prompt</span><pre>Review my app for bugs and edge cases a real user might hit. List what you find, worst first, and don't change anything until I say which to fix.</pre></div>
-    </li>
-  </ul>
-
-  <h2>Debugging</h2>
-  <ol class="steps">
-    <li><b>Describe exactly what happens</b>: what you did, what you expected, what you saw instead.</li>
-    <li><b>Look for error messages.</b> In your browser, open the developer console (<kbd>F12</kbd>, or <kbd>⌥</kbd><kbd>⌘</kbd><kbd>J</kbd> on a Mac in Chrome) and copy any red text.</li>
-    <li><b>Give Claude the evidence</b>: the error, a screenshot, the steps to make it happen.</li>
-    <li><b>If it's going round in circles</b>, go back to your last working commit and try a smaller step.</li>
-  </ol>
+  <h2>No free lunch: what costs money</h2>
+  <div class="table-wrap"><table>
+    <tr><th>What</th><th>When</th><th>Typical cost</th></tr>
+    <tr><td><b>Building</b>: AI writing your code</td><td>While you work on it</td><td>Your Claude Pro subscription</td></tr>
+    <tr><td><b>Front-end hosting</b>: serving your files</td><td>Every visit</td><td>Free for small sites</td></tr>
+    <tr><td><b>Back-end services</b>: servers, databases, AI calls</td><td>Every use</td><td>Free tiers, then pay as you go. Can add up!</td></tr>
+  </table></div>
+  <p class="muted">Two rules of thumb: building costs are one-off, serving costs keep going; and front ends are cheap, back ends can be expensive. The apps we built in class cost nothing to keep online.</p>
 
   <h2>Know your files</h2>
   <div class="table-wrap"><table>
@@ -101,7 +93,7 @@
   </ul>
 
   <div class="pager">
-    <a href="/ai/week-4/"><small>Previous</small>← Week 4: Build and Deploy Your App</a>
+    <a href="/ai/week-4/"><small>Previous</small>← Week 4: Improve Your App</a>
     <a class="next" href="/ai/help/"><small>Next</small>Help &amp; glossary →</a>
   </div>
 </main>

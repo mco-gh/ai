@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Week 2: Web Apps and GitHub · Build an App with AI</title>
-  <meta name="description" content="Week 2: web pages vs. web apps vs. mobile apps, front ends, and back ends, and saving your website to GitHub.">
+  <title>Week 2: Save and Publish Your Website · Build an App with AI</title>
+  <meta name="description" content="Week 2: store your website on GitHub, then put it live on the web with Netlify.">
   <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ai:scheme')) || 'light'; } catch {}</script>
   <link rel="icon" href="/ai/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/ai/style.css">
@@ -18,9 +18,9 @@
     <a href="/ai/">Home</a>
     <a href="/ai/setup/">Setup</a>
     <a class="wk" style="--c:var(--blue)" href="/ai/week-1/" title="Week 1: Your First Website">1</a>
-    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Web Apps and GitHub">2</a>
-    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Deploy Your Website">3</a>
-    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Build and Deploy Your App">4</a>
+    <a class="wk" style="--c:var(--teal)" href="/ai/week-2/" title="Week 2: Save and Publish Your Website">2</a>
+    <a class="wk" style="--c:var(--violet)" href="/ai/week-3/" title="Week 3: Build Your App">3</a>
+    <a class="wk" style="--c:var(--pink)" href="/ai/week-4/" title="Week 4: Improve Your App">4</a>
     <a class="wk" style="--c:var(--green)" href="/ai/week-5/" title="Week 5: Final Topics and Show &amp; Tell">5</a>
     <a href="/ai/help/">Help</a>
     <button class="theme-btn" type="button">☀️ Light</button>
@@ -30,54 +30,27 @@
 <main id="main" class="narrow" style="--c:var(--teal)">
   <section class="hero wk-hero">
     <div class="eyebrow">Week 2</div>
-    <h1>Web Apps and GitHub</h1>
-    <p>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</p>
+    <h1>Save and Publish Your Website</h1>
+    <p>Store your website safely on GitHub, then put it live on the web with Netlify.</p>
   </section>
 
   <div class="agenda">
-    <div><b>Talk</b>Pages, apps, front ends, and back ends</div>
-    <div><b>Demo</b>Turning a page into an app</div>
-    <div><b>Hands-on</b>Your website, saved on GitHub</div>
-    <div><b>Homework</b>Pick your app idea</div>
+    <div><b>Talk</b>GitHub, hosting, and deploying</div>
+    <div><b>Demo</b>From a folder to a live site</div>
+    <div><b>Hands-on</b>Your website, saved and live</div>
+    <div><b>Homework</b>Plan your app</div>
   </div>
+
+  <div class="note"><span>🧰</span><div><p><b>Before class:</b> make sure you've opened your free GitHub and Netlify accounts (see <a href="/ai/setup/">Setup</a>). It saves a lot of class time.</p></div></div>
 
   <h2>This week's ideas</h2>
-
-  <h3>Web page, web app, or mobile app?</h3>
-  <div class="table-wrap"><table>
-    <tr><th></th><th>Web page</th><th>Web app</th><th>Mobile app</th></tr>
-    <tr><th>What it does</th><td>Shows information</td><td>Does something: responds, calculates, remembers</td><td>Does something, on a phone</td></tr>
-    <tr><th>How you get it</th><td>Open a link</td><td>Open a link</td><td>Install from an app store</td></tr>
-    <tr><th>Works on</th><td>Any device with a browser</td><td>Any device with a browser</td><td>iPhone or Android, built separately</td></tr>
-    <tr><th>Examples</th><td>Your personal website</td><td><a href="https://mco.dev/apps/" target="_blank" rel="noopener">mco.dev/apps</a>, Google Maps</td><td>WhatsApp, banking apps</td></tr>
-  </table></div>
-  <p>In this course we build <b>web apps</b>: they're the quickest way to get something real in front of people, and they work on phones too.</p>
-
-  <h3>Front end and back end</h3>
-  <div class="split">
-    <div class="card tile" style="--c:var(--blue)"><div class="ico">🖥️</div><h3>Front end (FE)</h3><p class="muted">Everything that runs <b>in the browser</b>: the HTML, CSS, and JavaScript your visitors download. Cheap or free to host.</p></div>
-    <div class="card tile" style="--c:var(--pink)"><div class="ico">🗄️</div><h3>Back end (BE)</h3><p class="muted">Code that runs <b>on a server</b> you control: it can store shared data, keep secrets like API keys, and do heavy work. Costs more, and needs more care.</p></div>
-  </div>
-
-  <h3>Do I need a back end?</h3>
-  <div class="split">
-    <div class="card"><b>Front end only is fine when…</b><ul class="muted" style="margin:.5rem 0 0">
-      <li>each visitor only sees their own data (saved in their browser)</li>
-      <li>there are no secrets to hide</li>
-      <li>it's a tool, game, calculator, quiz, or flashcards</li></ul></div>
-    <div class="card"><b>You'll want a back end when…</b><ul class="muted" style="margin:.5rem 0 0">
-      <li>people share data: comments, bookings, high scores</li>
-      <li>you call a paid service, like an AI model, with your own key</li>
-      <li>you need accounts, payments, or email</li></ul></div>
-  </div>
-  <div class="note"><span>🧭</span><div><p><b>Rule of thumb:</b> start front end only. Most first apps don't need a back end, and you can add one later when you hit something that truly needs it.</p></div></div>
 
   <h3>What is GitHub?</h3>
   <p>GitHub is a website that stores your project's files <b>with their full history</b>. Programmers use it for almost everything, and it's just as useful for a hobbyist:</p>
   <div class="grid">
     <div class="card"><b>🛟 Backup</b><p class="muted">Your work is safe even if your laptop isn't.</p></div>
     <div class="card"><b>⏪ Undo</b><p class="muted">Every saved version is kept, so you can always go back to one that worked.</p></div>
-    <div class="card"><b>🚀 Deploy</b><p class="muted">Netlify will publish your site straight from GitHub (week 3).</p></div>
+    <div class="card"><b>🚀 Publish</b><p class="muted">Netlify publishes your site straight from GitHub.</p></div>
     <div class="card"><b>🤝 Share</b><p class="muted">Show your code to others, or work on it together.</p></div>
   </div>
   <p>A few words you'll hear:</p>
@@ -88,9 +61,16 @@
     <li><b>Pull request (PR):</b> a proposed change that someone reviews before it's merged in. Handy later; not needed for this course.</li>
   </ul>
 
-  <h2>In class: save your website to GitHub</h2>
+  <h3>Hosting and deploying</h3>
+  <p><b>Hosting</b> means keeping your files on a server that's always on and connected, so anyone can visit. <b>Deploying</b> means putting a new version there. We'll use <b>Netlify</b>, which hosts sites like yours for free and deploys automatically:</p>
+  <div class="grid">
+    <div class="card tile" style="--c:var(--blue)"><div class="ico">💬</div><h3>You ask</h3><p class="muted">Claude Code changes your files.</p></div>
+    <div class="card tile" style="--c:var(--teal)"><div class="ico">⬆️</div><h3>You push</h3><p class="muted">The new version goes to GitHub.</p></div>
+    <div class="card tile" style="--c:var(--violet)"><div class="ico">🌍</div><h3>Netlify publishes</h3><p class="muted">Within a minute, it's live for everyone.</p></div>
+  </div>
+
+  <h2>In class, part 1: save your website to GitHub</h2>
   <ol class="steps">
-    <li><b>Create a free GitHub account</b> at <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Pick a username you're happy to show people: it can appear in your project addresses.</li>
     <li><b>Open your <code>my-website</code> folder in Claude Code</b> and ask it to set things up:
       <div class="prompt"><span class="label">Prompt</span><pre>I want to save this website to GitHub. I'm a beginner. Please:
 1. check whether git and the GitHub CLI (gh) are installed, and help me install them if not,
@@ -101,30 +81,50 @@
 Explain each step briefly before you do it.</pre></div>
     </li>
     <li><b>Open the link</b> and find your files on GitHub. Click a file, then <b>History</b>, to see your commit.</li>
-    <li><b>Make a change and save it again:</b>
-      <div class="prompt"><span class="label">Prompt</span><pre>Add a footer with the current year and my name. Then commit with a clear message and push it to GitHub.</pre></div>
+  </ol>
+
+  <h2>In class, part 2: put it on the web with Netlify</h2>
+  <ol class="steps">
+    <li><b>Log in to <a href="https://app.netlify.com" target="_blank" rel="noopener">Netlify</a></b> with your GitHub account.</li>
+    <li><b>Add a new site</b> (Netlify may call it a project): choose <b>Import an existing project</b>, then <b>GitHub</b>.</li>
+    <li><b>Pick your <code>my-website</code> repo.</b> Leave the build settings empty: your site is plain files, so there's nothing to build.</li>
+    <li><b>Click Deploy.</b> After a few seconds you'll get an address like <code>random-name-123.netlify.app</code>. Open it: that's your site, live on the web. 🎉</li>
+    <li><b>Give it a better name</b> in Netlify's site settings, for example <code>yourname.netlify.app</code>.</li>
+    <li><b>Prove the loop works.</b> Back in Claude Code:
+      <div class="prompt"><span class="label">Prompt</span><pre>Add a short "What I'm learning" section to my home page about this course. Then commit and push.</pre></div>
+      Refresh your live site a minute later and watch the change appear.
     </li>
   </ol>
-  <div class="note"><span>🔁</span><div><p><b>Your new habit:</b> whenever something works, ask Claude Code to <i>commit and push</i>. It's your save button and your undo history.</p></div></div>
+  <div class="note"><span>🔁</span><div><p><b>Your new habit:</b> whenever something works, ask Claude Code to <i>commit and push</i>. It's your save button, your undo history, and now your publish button too.</p></div></div>
 
-  <h2>Homework</h2>
+  <h2>Homework: plan your app</h2>
+  <p>A good plan is the best prompt you'll ever write, and it means you can start building straight away next week. Ask Claude to help you turn your idea into one:</p>
+  <div class="prompt"><span class="label">Prompt</span><pre>I'm a beginner planning my first web app. Interview me with a few questions, one at a time, then write a short project plan in a file called PLAN.md with these sections:
+- Name and one-sentence description
+- Who it's for and what problem it solves
+- Main features for a first version (keep it small: 3–5 features)
+- Nice-to-have features for later
+- What each screen looks like, in words
+- How I'll know it works (simple tests I can try)</pre></div>
   <p class="progress" data-for="w2"></p>
   <ul class="check" data-id="w2">
-    <li><label><input type="checkbox" value="push"><span>Make a few more improvements to your website, committing and pushing after each one.</span></label></li>
-    <li><label><input type="checkbox" value="history"><span>Look at your repo's history on GitHub and find your earliest version.</span></label></li>
-    <li><label><input type="checkbox" value="idea"><span>Choose your app idea. Write one or two sentences: who it's for and what it does.</span></label></li>
-    <li><label><input type="checkbox" value="febe"><span>Decide (or ask Claude) whether your idea needs a back end. Front end only is a great start.</span></label></li>
+    <li><label><input type="checkbox" value="live"><span>Your website is live at a name you like.</span></label></li>
+    <li><label><input type="checkbox" value="phone"><span>Open it on your phone and send the link to a friend.</span></label></li>
+    <li><label><input type="checkbox" value="plan"><span>You have a <code>PLAN.md</code> for your app, small enough to build in a week.</span></label></li>
+    <li><label><input type="checkbox" value="share"><span>Email me your plan if you'd like feedback before week 3.</span></label></li>
   </ul>
 
   <h2>Links</h2>
   <ul>
     <li><a href="https://docs.github.com/en/get-started/start-your-journey/about-github-and-git" target="_blank" rel="noopener">About GitHub and Git</a></li>
     <li><a href="https://cli.github.com/" target="_blank" rel="noopener">GitHub CLI</a> and <a href="https://desktop.github.com/" target="_blank" rel="noopener">GitHub Desktop</a> (a point-and-click alternative)</li>
+    <li><a href="https://docs.netlify.com/welcome/add-new-site/" target="_blank" rel="noopener">Netlify: add a new site</a></li>
+    <li><a href="https://docs.netlify.com/domains-https/custom-domains/" target="_blank" rel="noopener">Using your own domain name</a> (optional, costs a few pounds a year)</li>
   </ul>
 
   <div class="pager">
     <a href="/ai/week-1/"><small>Previous</small>← Week 1: Your First Website</a>
-    <a class="next" href="/ai/week-3/"><small>Next</small>Week 3: Deploy Your Website →</a>
+    <a class="next" href="/ai/week-3/"><small>Next</small>Week 3: Build Your App →</a>
   </div>
 </main>
 
