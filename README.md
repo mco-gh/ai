@@ -17,4 +17,4 @@ Every page repeats the same header and footer, so a nav change means editing all
 
 Checklist ticks and the theme choice are saved in the visitor's browser only (`localStorage` keys starting `ai:`).
 
-This repo is mounted as a git submodule at `static/ai` in the mco.dev Hugo site.
+This repo is mounted as a git submodule at `apps/ai` in the mco.dev Hugo site.
